@@ -8,4 +8,3 @@ I'm not new to coding, just back at it. I was learning HMTL/CSS a couple years a
 
 <a href="/gif/contentmenu-tk-KJqWcE" title="ContentMenu_TK"><img src="https://i.makeagif.com/media/1-13-2019/KJqWcE.gif" alt="ContentMenu_TK"></a><div style="font-size:11px;"></div>
 
-**Learning Code**
