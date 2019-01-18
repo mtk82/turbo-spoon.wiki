@@ -2,8 +2,8 @@
 
 Downloaded Android Studio, Brackets and Dreamweaver to my main computer today. Excited to learn new things. 
 
-Looking at ways to design my sidebar for this wiki as well:
-
+Looking at ways to design my sidebar for this wiki with this code:
+"
 <!DOCTYPE html>
 <html>
 <title>turbo_spoon</title>
@@ -36,3 +36,4 @@ Looking at ways to design my sidebar for this wiki as well:
       
 </body>
 </html>
+"
