@@ -13,4 +13,4 @@ Codex:
 
 Calculator:
 
-<a href="/gif/calculaterui-DKYOYB" title="CalculaterUI"><img src="https://i.makeagif.com/media/2-15-2019/DKYOYB.gif" alt="CalculaterUI"></a><div style="font-size:11px;">make <a href="/" title="make a gif">art & design GIFs</a> like this at MakeaGif</div>
+<a href="/gif/calculaterui-DKYOYB" title="CalculaterUI"><img src="https://i.makeagif.com/media/2-15-2019/DKYOYB.gif" alt="CalculaterUI"></a><div style="font-size:11px;">
