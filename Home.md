@@ -2,7 +2,7 @@
 ***
 # Welcome to the turbo-spoon wiki!
 
-Here you will find useful **_links_** and other cool stuff. 🔢 
+Here you will find useful **_links_** and a wealth of coding, scripts and mathamatic formulas and concepts. 🔢 
 
 Codex gif: :
 
