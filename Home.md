@@ -1,6 +1,6 @@
 
 ***
-# Welcome to the turbo-spoon wiki!
+# Welcome to the turbo-spoon (learning) wiki!
 
 Here you will find useful **_links_** and a wealth of coding, scripts and, formulas and concepts. 🔢 
 
