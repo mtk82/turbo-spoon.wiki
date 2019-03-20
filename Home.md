@@ -2,7 +2,9 @@
 ***
 # Welcome to the turbo-spoon (learning) wiki!
 
-Here you will find useful **_links_** and a wealth of coding, scripts and, formulas and concepts. 🔢 
+Here you will find useful **_links_** and a wealth of coding, scripts and, formulas and concepts. 🔢 Yes, I like using emojis. I've loved math since childhood, was discouraged - being told women don't need to know math. And recently heard a TEDtalk that part of me up. 
+
+March 18, 2019: Spent 12 hours straight learning math. It was invigorating!
 
 Testing fenced code blocks: :school_satchel:
 
