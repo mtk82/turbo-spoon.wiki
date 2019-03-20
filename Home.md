@@ -4,7 +4,15 @@
 
 Here you will find useful **_links_** and a wealth of coding, scripts and, formulas and concepts. 🔢 
 
-Codex gif: :
+Testing fenced code blocks: :school_satchel:
+
+```
+function test() {
+  console.log("notice the blank line before this function?");
+}
+```
+
+Codex gif:
 
 <a href="/gif/contentmenu-tk-KJqWcE" title="ContentMenu_TK"><img src="https://i.makeagif.com/media/1-13-2019/KJqWcE.gif" alt="ContentMenu_TK"></a><div style="font-size:11px;">
 
