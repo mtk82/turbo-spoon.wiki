@@ -1,6 +1,6 @@
 # Learning to Code
 
-Acronyms:
+## Acronyms:
 
 **API**
 
