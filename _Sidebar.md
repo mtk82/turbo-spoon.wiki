@@ -13,16 +13,16 @@
   <a href="#" class="w3-bar-item w3-button">Link 3</a>
 </div>
 
-<!-- Page Content -->
+<!-- Content -->
 <div style="margin-left:25%">
 
 <div class="w3-container w3-teal">
-  <h1>My Wiki</h1>
+  <h1>Mtk82's Wiki</h1>
 </div>
 
 <div class="w3-container">
-<h2>This is my side bar</h2>
-<p>This is a paragraph in my sidebar</p>
+<h2>This is my sidebar chocolate_bar</h2>
+<p>Where you can find things</p>
 
 </div>
 
