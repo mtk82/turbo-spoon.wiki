@@ -22,7 +22,7 @@
 
 <div class="w3-container">
 <h2>This is my sidebar :chocolate_bar:</h2>
-<p>Where you can find things</p>
+<p>Where you can find things :speak_no_evil:</p>
 
 </div>
 
