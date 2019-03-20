@@ -21,7 +21,7 @@
 </div>
 
 <div class="w3-container">
-<h2>This is my sidebar chocolate_bar</h2>
+<h2>This is my sidebar :chocolate_bar:</h2>
 <p>Where you can find things</p>
 
 </div>
