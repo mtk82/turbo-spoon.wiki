@@ -1,4 +1,4 @@
-Syntax highlighted code block
+'''Syntax highlighted code block
 
 # Header 1
 ## Header 2
@@ -12,4 +12,4 @@ Syntax highlighted code block
 
 **Bold** and _Italic_ and `Code` text
 
-[Link](url) and ![Image](src)
+[Link](url) and ![Image](src)'''
