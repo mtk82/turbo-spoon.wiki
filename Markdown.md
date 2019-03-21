@@ -1,4 +1,5 @@
-'''Syntax highlighted code block
+```markdown
+Syntax highlighted code block
 
 # Header 1
 ## Header 2
@@ -12,4 +13,5 @@
 
 **Bold** and _Italic_ and `Code` text
 
-[Link](url) and ![Image](src)'''
+[Link](url) and ![Image](src)
+```
