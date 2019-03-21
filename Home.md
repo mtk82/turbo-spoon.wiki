@@ -4,8 +4,6 @@
 
 Here you will find useful **_links_** and a wealth of coding, scripts and, formulas and concepts I'm learning or want to remember. 🔢 Yes, I like using emojis. 
 
-* March 18, 2019: Spent 12 hours straight learning math. It was invigorating.
-
 Testing fenced code blocks: :school_satchel:
 
 ```
