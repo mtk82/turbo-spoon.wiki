@@ -16,9 +16,9 @@
   <body>
   <!--javascript-->
   <script>
-   document.write("<h3>Hello World this is Javascript inside of HTML code!</h3>");
+   document.write("<h3>Hello World this is Javascript inside of HTML code!</h3>")
   </script>
  </body>
 </html>
 
-Link to GitHub emojis: https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md
+Link to GitHub emojis: <link href= "https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md">
