@@ -21,4 +21,4 @@
  </body>
 </html>
 
-Link to GitHub emojis: <link href= "https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md">
+Link to GitHub emojis: <a link href= "https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md">
